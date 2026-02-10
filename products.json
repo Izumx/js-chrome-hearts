@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "cross ball-chain necklace",
+    "brand": "Chrome Hearts",
+    "price": "3,764",
+    "currency": "$",
+    "image1": "assets/jewellery1.png",
+    "image2": "assets/jewellery2.png",
+    "category": "Jewelry"
+  },
+  {
+    "id": 2,
+    "name": "geometric-frame glasses",
+    "brand": "Chrome Hearts",
+    "price": "4,494",
+    "currency": "$",
+    "image1": "assets/glasses1.png",
+    "image2": "assets/glasses2.png",
+    "category": "Accessories"
+  },
+  {
+    "id": 3,
+    "name": "cross-detail glasses",
+    "brand": "Chrome Hearts",
+    "price": "3,369",
+    "currency": "$",
+    "image1": "assets/brownglasses1.png",
+    "image2": "assets/brownglasses2.png",
+    "category": "Accessories"
+  },
+  {
+    "id": 4,
+    "name": "tonal-monogram card holder",
+    "brand": "Chrome Hearts",
+    "price": "2,229",
+    "currency": "$",
+    "image1": "assets/bag1.png",
+    "image2": "assets/bag2.png",
+    "category": "Bags"
+  },
+  {
+    "id": 5,
+    "name": "Silver Morning ski goggles",
+    "brand": "Chrome Hearts",
+    "price": "5,056",
+    "currency": "$",
+    "image1": "assets/snowglasses1.png",
+    "image2": "assets/snowglasses2.png",
+    "category": "Accessories"
+  },
+  {
+    "id": 6,
+    "name": "floral cross-appliqué denim jacket",
+    "brand": "Chrome Hearts",
+    "price": "11,234",
+    "currency": "$",
+    "image1": "assets/jacket1.png",
+    "image2": "assets/jacket2.png",
+    "category": "Clothing"
+  }
+]
